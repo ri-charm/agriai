@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+motor
+python-dotenv
+firebase-admin
+httpx
+google-genai
+scikit-learn
+pandas
+numpy
+xgboost
