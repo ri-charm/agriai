@@ -1,5 +1,7 @@
 import os
+# pyrefly: ignore [missing-import]
 import httpx
+# pyrefly: ignore [missing-import]
 from fastapi import APIRouter, HTTPException, Query
 
 router = APIRouter(prefix="/api/weather", tags=["Weather"])
