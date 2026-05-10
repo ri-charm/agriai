@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Python Virtual Environment
+backend/venv/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.local
+backend/.env
+frontend/.env.local
+backend/serviceAccountKey.json.json
+
+# Next.js build output
+.next/
+out/
+frontend/.next/
+frontend/out/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+backend/__pycache__/
+backend/*/__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
